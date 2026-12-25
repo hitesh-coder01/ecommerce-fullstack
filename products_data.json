@@ -1,0 +1,272 @@
+[
+{
+  "model": "myapp.category",
+  "pk": 1,
+  "fields": {
+    "name": "Electronics",
+    "slug": "electronics"
+  }
+},
+{
+  "model": "myapp.category",
+  "pk": 2,
+  "fields": {
+    "name": "Books",
+    "slug": "books"
+  }
+},
+{
+  "model": "myapp.category",
+  "pk": 3,
+  "fields": {
+    "name": "Fashion",
+    "slug": "fashion"
+  }
+},
+{
+  "model": "myapp.category",
+  "pk": 4,
+  "fields": {
+    "name": "Home & Kitchen",
+    "slug": ""
+  }
+},
+{
+  "model": "myapp.product",
+  "pk": 1,
+  "fields": {
+    "category": 1,
+    "name": "iphone 17 pro",
+    "description": "The Apple A19 Pro chip is the powerhouse inside the iPhone 17 Pro, built on an advanced 3nm (nanometer) process that maximizes speed and efficiency.",
+    "price": "127000.00",
+    "stock": 12,
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkFRVI18T7RBh9aARItMAB_nTFKppEXhbjReIxpNZRGA&s",
+    "created_at": "2026-11-05T05:16:11.227Z"
+  }
+},
+{
+  "model": "myapp.product",
+  "pk": 2,
+  "fields": {
+    "category": 2,
+    "name": "Notebook 9pcs",
+    "description": "empty Notebook,your python code whatever you want",
+    "price": "1000.00",
+    "stock": 22,
+    "image_url": "https://www.walnutpublication.com/blog/wp-content/uploads/2024/04/6897358.jpg",
+    "created_at": "2026-11-05T05:18:30.238Z"
+  }
+},
+{
+  "model": "myapp.product",
+  "pk": 3,
+  "fields": {
+    "category": 1,
+    "name": "Sony WH-1000XM5 Wireless Headphones",
+    "description": "Active Noise Cancellation, 30-hour battery life, crisp hands-free calling, and lightweight comfort.",
+    "price": "26990.00",
+    "stock": 100,
+    "image_url": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=600](https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=600",
+    "created_at": "2026-12-25T13:27:01.257Z"
+  }
+},
+{
+  "model": "myapp.product",
+  "pk": 4,
+  "fields": {
+    "category": 1,
+    "name": "Apple AirPods Pro (2nd Gen)",
+    "description": "USB-C charging case, adaptive audio, active noise cancellation, and personalized spatial audio.",
+    "price": "21999.00",
+    "stock": 100,
+    "image_url": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=600](https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=600",
+    "created_at": "2026-12-25T13:27:43.013Z"
+  }
+},
+{
+  "model": "myapp.product",
+  "pk": 5,
+  "fields": {
+    "category": 1,
+    "name": "Keychron K2 Mechanical Keyboard",
+    "description": "Compact 75% wireless Bluetooth mechanical keyboard with brown tactile switches and backlit keys.",
+    "price": "8499.00",
+    "stock": 100,
+    "image_url": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=600](https://images.unsplash.com/photo-1595225476474-87563907a212?w=600",
+    "created_at": "2026-12-25T13:28:31.733Z"
+  }
+},
+{
+  "model": "myapp.product",
+  "pk": 6,
+  "fields": {
+    "category": 1,
+    "name": "Logitech MX Master 3S Mouse",
+    "description": "Ergonomic wireless mouse with 8K DPI tracking, ultra-quiet clicks, and MagSpeed scrolling.",
+    "price": "8995.00",
+    "stock": 10,
+    "image_url": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600](https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600",
+    "created_at": "2026-12-25T13:29:16.616Z"
+  }
+},
+{
+  "model": "myapp.product",
+  "pk": 7,
+  "fields": {
+    "category": 3,
+    "name": "Classic White Canvas Sneakers",
+    "description": "Minimalist low-top everyday sneakers with cushioned insole and durable rubber sole.",
+    "price": "2499.00",
+    "stock": 100,
+    "image_url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600](https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600",
+    "created_at": "2026-12-25T13:30:51.795Z"
+  }
+},
+{
+  "model": "myapp.product",
+  "pk": 8,
+  "fields": {
+    "category": 3,
+    "name": "Men's Slim Fit Denim Jacket",
+    "description": "Vintage wash 100% cotton denim jacket with button closure and classic chest pockets.",
+    "price": "3299.00",
+    "stock": 100,
+    "image_url": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=600](https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=600",
+    "created_at": "2026-12-25T13:31:50.912Z"
+  }
+},
+{
+  "model": "myapp.product",
+  "pk": 9,
+  "fields": {
+    "category": 3,
+    "name": "Minimalist Leather Analog Watch",
+    "description": "Sleek matte dial wristwatch with genuine brown leather strap and 30m water resistance.",
+    "price": "4999.00",
+    "stock": 100,
+    "image_url": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600](https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600",
+    "created_at": "2026-12-25T13:32:36.650Z"
+  }
+},
+{
+  "model": "myapp.product",
+  "pk": 10,
+  "fields": {
+    "category": 4,
+    "name": "French Press Coffee Maker (600ml)",
+    "description": "Heat-resistant borosilicate glass carafe with dual stainless steel mesh filter.",
+    "price": "1299.00",
+    "stock": 100,
+    "image_url": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600](https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600",
+    "created_at": "2026-12-25T13:34:36.784Z"
+  }
+},
+{
+  "model": "myapp.product",
+  "pk": 11,
+  "fields": {
+    "category": 4,
+    "name": "Ceramic Matte Coffee Mug Set",
+    "description": "Set of 2 handcrafted 350ml speckled ceramic mugs, microwave and dishwasher safe.",
+    "price": "899.00",
+    "stock": 35,
+    "image_url": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=600](https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=600",
+    "created_at": "2026-12-25T13:35:26.077Z"
+  }
+},
+{
+  "model": "myapp.order",
+  "pk": 1,
+  "fields": {
+    "user": 4,
+    "total_amount": "127000.00",
+    "status": "Completed",
+    "created_at": "2026-11-05T09:14:35.955Z"
+  }
+},
+{
+  "model": "myapp.order",
+  "pk": 2,
+  "fields": {
+    "user": 4,
+    "total_amount": "127000.00",
+    "status": "Completed",
+    "created_at": "2026-11-05T09:15:23.977Z"
+  }
+},
+{
+  "model": "myapp.order",
+  "pk": 3,
+  "fields": {
+    "user": 4,
+    "total_amount": "129000.00",
+    "status": "Completed",
+    "created_at": "2026-11-05T09:56:13.872Z"
+  }
+},
+{
+  "model": "myapp.order",
+  "pk": 4,
+  "fields": {
+    "user": 4,
+    "total_amount": "1000.00",
+    "status": "Completed",
+    "created_at": "2026-11-05T11:01:32.851Z"
+  }
+},
+{
+  "model": "myapp.orderitem",
+  "pk": 1,
+  "fields": {
+    "order": 1,
+    "product": 1,
+    "product_name": "iphone 17 pro",
+    "price": "127000.00",
+    "quantity": 1
+  }
+},
+{
+  "model": "myapp.orderitem",
+  "pk": 2,
+  "fields": {
+    "order": 2,
+    "product": 1,
+    "product_name": "iphone 17 pro",
+    "price": "127000.00",
+    "quantity": 1
+  }
+},
+{
+  "model": "myapp.orderitem",
+  "pk": 3,
+  "fields": {
+    "order": 3,
+    "product": 2,
+    "product_name": "Notebook 9pcs",
+    "price": "1000.00",
+    "quantity": 2
+  }
+},
+{
+  "model": "myapp.orderitem",
+  "pk": 4,
+  "fields": {
+    "order": 3,
+    "product": 1,
+    "product_name": "iphone 17 pro",
+    "price": "127000.00",
+    "quantity": 1
+  }
+},
+{
+  "model": "myapp.orderitem",
+  "pk": 5,
+  "fields": {
+    "order": 4,
+    "product": 2,
+    "product_name": "Notebook 9pcs",
+    "price": "1000.00",
+    "quantity": 1
+  }
+}
+]
